@@ -88,6 +88,27 @@ The project uses a source Excel workbook containing multiple worksheets represen
 
 ---
 
+## 🔄 Before vs. After Data Modelling
+
+The initial dataset contained **23 raw source tables** with different structures and relationships.
+
+After data cleaning and transformation using Power Query, these were reorganised into **13 structured model tables**, along with a separate measures table.
+
+This helped create a more organised analytical data model using fact and dimension tables.
+
+### Data Model Comparison
+
+![Before and After Data Model](Screenshots/data_model_before_after_comparison.png)
+
+**Key improvements:**
+- Consolidated and reorganised raw business tables.
+- Created structured fact and dimension tables.
+- Established relationships between relevant tables.
+- Improved the overall organisation of the data model.
+
+
+---
+
 ## 🧠 Key Concepts Applied
 
 - Fact Tables and Dimension Tables
