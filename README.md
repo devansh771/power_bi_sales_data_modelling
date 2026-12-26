@@ -84,7 +84,7 @@ The project uses a source Excel workbook containing multiple worksheets represen
 
 <!-- Replace the image path below with your data model screenshot location -->
 
-![Power BI Data Model](Screenshots/data_model.png)
+![Power BI Data Model](Screenshots/after_cleaning_data_model.png)
 
 ---
 
